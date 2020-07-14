@@ -48,16 +48,16 @@ author-id: krystian
 
     This front-matter will be used at the bottom of the blog post, to list all the blog posts that have been written by curent author, as shown below.
 
-  ![all post image](all_post.jpg)
+  ![all post image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/all_post.jpg)
 
 4. **title** front-matter will be used as blog post title.
 
-  ![title image](title.jpg)
+  ![title image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/title.jpg)
 
 5. **author-id** front-matter, this refers to the files that are inside the `people` folder (without file extension) and will be used to show the author's name just below the post's title linking it to the author's profile page.
 Valid values would be `damian`, `glen`, `jens`, and so on.
 
-  ![people image](people.png)
+  ![people image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/people.png)
 
 It will pull the author's name from the `{author-id}.html` by checking `member-name` front-matter under the hood.
 e.g. The above front-matter will check `member-name` front-matter from `krystian.html`, which will result in: `Krystian Stasiowski`.
@@ -71,16 +71,16 @@ member-name: Krystian Stasiowski
 ---
 ```
 
-  ![author-id](author-id.png)
+  ![author-id](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/author-id.png)
 
   Posting without `author-id` front matter wouldn't display the author's name.
 
-  ![no-author-id](no-author-id.png)
+  ![no-author-id](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/no-author-id.png)
 
 
 ## Example Post
 
-Here is a sample post named [2020-01-01-Post-Example.md](./2020-01-01-Post-Example.md) with following contents:
+Here is a sample post named [2020-01-01-Post-Example.md](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/2020-01-01-Post-Example.md) with following contents:
 
 ```markdown
 ---
@@ -96,4 +96,4 @@ This is an example of a blog post.
 
 If we put the file inside `_posts` folder, it will be rendered like this: 
 
-  ![test image](test.png)
+  ![test image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/test.png)
