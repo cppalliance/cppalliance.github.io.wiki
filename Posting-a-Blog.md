@@ -41,7 +41,7 @@ author-id: krystian
 
     Right now **dark** is the only valid value.
 
-  ![dark nav image](dark_nav.jpg)
+  ![dark nav image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/dark_nav.jpg)
 
 3. **categories** front-matter, this will mark the current blog post to belong to a specific author.
     Valid categories values are: `company`, `krystian`, `louis`, `rene`, `vinnie`, `marshall`, `damian`, `richard`.
