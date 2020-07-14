@@ -5,7 +5,7 @@ The `_posts` folder is where your blog posts live. You typically write posts in 
 
 ## Creating Posts
 
-### Naming Post File
+### Naming a Post
 To create a post, add a file named as the following format to the `_posts` directory:
 
 ```
@@ -19,7 +19,7 @@ Where `YEAR` is a four-digit number, `MONTH` and `DAY` are both two-digit number
 2012-09-12-how-to-write-a-blog.md
 ```
 
-### Meanings of Elements in the Front-matter of a Post
+### Meanings of Elements in the Front-Matter
 All the blog post files must begin with a **front matter** block which is typically used to set a **layout** or other meta data.
 ```markdown
 ---
