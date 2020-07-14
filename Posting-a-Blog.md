@@ -1,5 +1,3 @@
-# Posting a Blog
-
 Blogging is baked into Jekyll. You write blog posts as text files and Jekyll provides everything you need to turn it into a blog.
 
 ## Posts Folder
