@@ -1,4 +1,4 @@
-Particular lines of codes can be highlighted by adding `{:pre data-line="[line#3],[line#6]-[line#8]"}` just before code-blocks.
+Particular lines of codes can be highlighted by adding `{:pre data-line="[line#3],[line#6]-[line#8]"}` just before a code-block.
 
 For example:
 <pre>
