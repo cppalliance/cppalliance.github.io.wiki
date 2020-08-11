@@ -29,4 +29,4 @@ main()
 </pre>
 
 This is how the above one will be rendered like:
-![line-highlight](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/line-highlight.png)
+![line-highlight](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/line-highlight.png)
