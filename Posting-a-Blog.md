@@ -25,9 +25,9 @@ All the blog post files must begin with a **front matter** block which is typica
 ---
 layout: post
 nav-class: dark
-categories: krystian
-title: Krystian's March Update
-author-id: krystian
+categories: company, louis
+title: New Boost Release
+author-id: louis
 ---
 ```
 
@@ -42,7 +42,7 @@ author-id: krystian
   ![dark nav image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/dark_nav.jpg)
 
 3. **categories** front-matter, this will mark the current blog post to belong to a specific author.
-    Valid categories values are: `company`, `krystian`, `louis`, `rene`, `vinnie`, `marshall`, `damian`, `richard`.
+    Valid categories values are: `company`, `vinnie`, `louis`, `rene`, `richard`, `sam`, `dmitry`, `emil`.
 
     This front-matter will be used at the bottom of the blog post, to list all the blog posts that have been written by curent author, as shown below.
 
@@ -57,36 +57,39 @@ Valid values would be `damian`, `glen`, `jens`, and so on.
 
   ![people image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/people.png)
 
-It will pull the author's name from the `{author-id}.html` by checking `member-name` front-matter under the hood.
-e.g. The above front-matter will check `member-name` front-matter from `krystian.html`, which will result in: `Krystian Stasiowski`.
+  It will pull the author's name from the `{author-id}.html` by checking `member-name` front-matter under the hood.
+  e.g. The above front-matter will check `member-name` front-matter from `louis.html`, which will result in: `Louis Tatta`.
 
-The following shows how `people\krystian.html` looks like:
-```markdown
----
-layout: team
-nav-class: dark
-member-name: Krystian Stasiowski
----
-```
+  The following shows how `people\louis.html` looks like:
+    ```markdown
+    ---
+    layout: team
+    nav-class: dark
+    member-name: Louis Tatta
+    ---
+    ```
 
-  ![author-id](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/author-id.png)
+  ![author-name-link](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/author-name-link.jpg)
 
-  Posting without `author-id` front matter wouldn't display the author's name.
+6. **author-name** front-matter, this can be used when an author's bio page doesn't exist in the `people` folder and there is no author information but you want to display the author's name.
 
-  ![no-author-id](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/no-author-id.png)
+  ![author-name](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/author-name.jpg)
 
+  > Posting without `author-id` or `author-name` front matter wouldn't display the author's name.
+
+  ![no-author-id](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/no-author-id.jpg)
 
 ## Example Post
 
-Here is a sample post named [2020-01-01-Post-Example.md](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/2020-01-01-Post-Example.md) with following contents:
+Here is a sample post named [2021-02-04-Sample-Post1.md](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/2021-02-04-Sample-Post1.md) with following contents:
 
 ```markdown
 ---
 layout: post
 nav-class: dark
-categories: krystian
-title: Test
-author-id: krystian
+categories: louis
+title: Sample Post 1
+author-id: louis
 ---
 
 This is an example of a blog post.
@@ -94,4 +97,4 @@ This is an example of a blog post.
 
 If we put the file inside `_posts` folder, it will be rendered like this: 
 
-  ![test image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/test.png)
+  ![sample post image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/sample_post.jpg)
