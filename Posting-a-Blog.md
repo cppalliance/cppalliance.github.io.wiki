@@ -25,9 +25,10 @@ All the blog post files must begin with a **front matter** block which is typica
 ---
 layout: post
 nav-class: dark
-categories: company, louis
+categories: louis
 title: New Boost Release
 author-id: louis
+author-name: Louis Tatta
 ---
 ```
 
