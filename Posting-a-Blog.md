@@ -72,7 +72,7 @@ Valid values would be `damian`, `glen`, `jens`, and so on.
 
   ![author-name-link](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/author-name-link.jpg)
 
-6. **author-name** front-matter, this can be used when an author's bio page doesn't exist in the `people` folder and there is no author information but you want to display the author's name.
+6. **author-name** front-matter, this can be used when an author's bio page named as `{author-id}.html` doesn't exist in the `people` folder and there is no way to get the author's name from the site but you want to display the author's name.
 
   ![author-name](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/author-name.jpg)
 
