@@ -63,13 +63,13 @@ Valid values would be `damian`, `glen`, `jens`, and so on.
 
   The following shows how `people\louis.html` looks like:
 
-    ```markdown
-    ---
-    layout: team
-    nav-class: dark
-    member-name: Louis Tatta
-    ---
-    ```
+```markdown
+---
+layout: team
+nav-class: dark
+member-name: Louis Tatta
+---
+```
 
   ![author-name-link](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/author-name-link.jpg)
 
