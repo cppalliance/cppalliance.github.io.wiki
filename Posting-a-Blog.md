@@ -62,6 +62,7 @@ Valid values would be `damian`, `glen`, `jens`, and so on.
   e.g. The above front-matter will check `member-name` front-matter from `louis.html`, which will result in: `Louis Tatta`.
 
   The following shows how `people\louis.html` looks like:
+
     ```markdown
     ---
     layout: team
