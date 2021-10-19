@@ -119,3 +119,5 @@ large-image: /images/blog-twitter-card-image
 It will look like this:
 
   ![Custom Twitter Card Image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/twitter-card-large-image.jpg)
+
+  > **NOTE:** Images for this card support an aspect ratio of 2:1 with minimum dimensions of 300x157 or maximum of 4096x4096 pixels. Images must be less than 5MB in size. JPG, PNG, WEBP and GIF formats are supported. Only the first frame of an animated GIF will be used. SVG is not supported.
