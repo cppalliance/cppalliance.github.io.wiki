@@ -101,9 +101,9 @@ If we put the file inside `_posts` folder, it will be rendered like this:
 
   ![sample post image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/sample_post.jpg)
 
-## Set up a custom image for Twitter card in the blog post
+## Set up a custom Twitter card image for a blog post
 
-A custom image for a Twitter card can be defined in a specific blog post by using **large-image** front-matter:
+A custom Twitter card image for a blog post can be defined by using **large-image** front-matter:
 
 ```markdown
 ---
@@ -116,6 +116,6 @@ large-image: /images/blog-twitter-card-image
 ---
 ```
 
-It will be look like this: 
+It will look like this:
 
   ![Custom Twitter Card Image](https://github.com/CPPAlliance/cppalliance.github.io/blob/develop/images/wiki/post/twitter-card-large-image.jpg)
